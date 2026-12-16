@@ -76,7 +76,9 @@ DSH 0.2.2-rc.3+ 自带的 `fileDrag` 服务若可用，是更上层的同类兜�
   本来就不接收文件拖放。
 - **只在桌面应用里出现**，且需要 DSH ≥ 0.2 的桌面壳（`dshDesktop.fileDrag`）。
   DSH 0.2.2-rc.3 及其后版本的桌面壳会重写拖拽文件名，插件已内置字节兜底；
-  0.2.2-rc.2 及更早的壳只做字符清洗，快路径直接成功。
+  0.2.2-rc.2 及更早的壳只做字符清洗，快路径直接成功。0.3.0-rc.1 上核对了
+  `sessionQuery.readEvent`、`workspaceFiles.stat`、`connection.fetch` 与
+  `deliverables.file.actions` 的契约，未变，无需改代码。
 
 ## 升级 / 卸载
 
